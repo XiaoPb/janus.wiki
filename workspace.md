@@ -1,0 +1,13 @@
+# 工作区
+
+[English](https://github.com/XiaoPb/janus/wiki/workspace-en)
+
+## 入口与操作
+
+从主页选择连接，从工具箱打开工具。Ctrl+K（macOS：⌘K）可查找已打开标签和工具。把非固定标签拖出可开独立窗口，关闭后返回主窗。
+
+## 注意事项
+
+全局搜索不同于设备会话的 Ctrl+F。切换标签不会断开连接。
+
+![工作区与快捷键界面](https://raw.githubusercontent.com/wiki/XiaoPb/janus/images/workspace.jpg)
