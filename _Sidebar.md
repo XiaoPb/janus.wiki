@@ -10,6 +10,7 @@
   - [MQTT 连接与消息](https://github.com/XiaoPb/janus/wiki/mqtt) · [EN](https://github.com/XiaoPb/janus/wiki/mqtt-en)
 - **协议与绘图 / Protocols and charts**
   - [设备协议与记录](https://github.com/XiaoPb/janus/wiki/protocols) · [EN](https://github.com/XiaoPb/janus/wiki/protocols-en)
+  - [协议测试用例](https://github.com/XiaoPb/janus/wiki/protocol-tests) · [EN](https://github.com/XiaoPb/janus/wiki/protocol-tests-en)
   - [绘图与 CSV](https://github.com/XiaoPb/janus/wiki/plot) · [EN](https://github.com/XiaoPb/janus/wiki/plot-en)
 - **自动化 / Automation**
   - [定时、序列与回复](https://github.com/XiaoPb/janus/wiki/automation) · [EN](https://github.com/XiaoPb/janus/wiki/automation-en)

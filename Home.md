@@ -32,6 +32,7 @@
 ## 协议与绘图
 
 - [设备协议与记录](https://github.com/XiaoPb/janus/wiki/protocols)
+- [协议测试用例](https://github.com/XiaoPb/janus/wiki/protocol-tests)
 - [绘图与 CSV](https://github.com/XiaoPb/janus/wiki/plot)
 
 ## 自动化

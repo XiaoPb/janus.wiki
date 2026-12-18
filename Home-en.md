@@ -32,6 +32,7 @@ The guides describe the current 0.2-series implementation. Earlier builds withou
 ## Protocols and charts
 
 - [Device protocols and recording](https://github.com/XiaoPb/janus/wiki/protocols-en)
+- [Protocol test cases](https://github.com/XiaoPb/janus/wiki/protocol-tests-en)
 - [Charts and CSV](https://github.com/XiaoPb/janus/wiki/plot-en)
 
 ## Automation
