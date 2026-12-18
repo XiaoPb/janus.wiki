@@ -2,7 +2,20 @@
 
 [English](https://github.com/XiaoPb/janus/wiki/Home-en)
 
-从左侧按模块查阅操作步骤；应用内可从「设置 → 关于与更新 → 打开帮助」进入，无需联网。截图来自 Windows 实际界面；绘图使用示例 CSV。
+从左侧按模块查阅操作步骤；点击主窗口顶栏的帮助图标，或从「设置 → 关于与更新 → 打开帮助」进入，无需联网。截图来自 Windows 实际界面；绘图使用示例 CSV。
+
+## 按任务查找
+
+| 想做什么 | 从哪里开始 |
+| --- | --- |
+| 验证收发是否通 | [串口与 VT100](https://github.com/XiaoPb/janus/wiki/uart)、[BLE](https://github.com/XiaoPb/janus/wiki/ble)、[TCP](https://github.com/XiaoPb/janus/wiki/tcp)或 [MQTT](https://github.com/XiaoPb/janus/wiki/mqtt) |
+| 让网络客户端操作串口参数 | [RFC 2217](https://github.com/XiaoPb/janus/wiki/rfc2217)。普通 TCP 只传输字节，不协商串口参数。 |
+| 从收到的字节中提取数值 | [设备协议与记录](https://github.com/XiaoPb/janus/wiki/protocols)。先对照数据类型、行结束符、分隔符或二进制字节序。 |
+| 打开文件或实时波形并做测量 | [绘图与 CSV](https://github.com/XiaoPb/janus/wiki/plot)。本地 CSV 图和实时协议图不需要反复切换页面。 |
+| 复用测试步骤 | [自动化](https://github.com/XiaoPb/janus/wiki/automation) 与 [Lua 指南](https://github.com/XiaoPb/janus/wiki/lua-guide) |
+| 核对设备固件或产测结果 | [固件升级](https://github.com/XiaoPb/janus/wiki/ota)与 [GH3220 离线产测](https://github.com/XiaoPb/janus/wiki/factory)；离线结果不代表真机通过。 |
+
+支持范围以当前 0.2 系列实现为准。较早的安装包若没有顶栏帮助图标，仍可从「关于与更新」进入。
 
 ## 工作区
 
