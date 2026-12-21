@@ -2,7 +2,7 @@
 
 [简体中文](https://github.com/XiaoPb/janus/wiki/Home)
 
-Browse the guides by module. In Janus, use the title bar help icon or choose **Settings → About & updates → Open Help** to read them offline. Screenshots show the actual Windows UI; the chart uses a sample CSV.
+Browse the guides by module. In Janus, use the title bar help icon or choose **Settings → About & updates → Open Help** to read them offline. Illustrations show actual Windows UI and workflows; the chart uses a sample CSV. Screens shared with the Chinese guides may show Simplified Chinese labels.
 
 ## Find a guide by task
 
@@ -15,7 +15,7 @@ Browse the guides by module. In Janus, use the title bar help icon or choose **S
 | Reuse a test sequence | [Automation](https://github.com/XiaoPb/janus/wiki/automation-en) and the [Lua guide](https://github.com/XiaoPb/janus/wiki/lua-guide-en) |
 | Update device firmware or review a production-test result | [Firmware updates](https://github.com/XiaoPb/janus/wiki/ota-en) and [GH3220 offline rehearsal](https://github.com/XiaoPb/janus/wiki/factory-en). A rehearsal is not a hardware pass. |
 
-The guides describe the current 0.2-series implementation. Earlier builds without the title-bar help icon still have the About page entry.
+The guides describe the current 0.3-series implementation. Earlier builds without the title-bar help icon still have the About page entry.
 
 ## Workspace
 
@@ -50,4 +50,5 @@ The guides describe the current 0.2-series implementation. Earlier builds withou
 ## Settings and updates
 
 - [Settings and storage](https://github.com/XiaoPb/janus/wiki/settings-en)
+- [Janus MCP tool reference](https://github.com/XiaoPb/janus/wiki/mcp-tools-en)
 - [About, updates, and feedback](https://github.com/XiaoPb/janus/wiki/updates-en)

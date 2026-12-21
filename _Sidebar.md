@@ -23,4 +23,5 @@
   - [GH3220 离线产测](https://github.com/XiaoPb/janus/wiki/factory) · [EN](https://github.com/XiaoPb/janus/wiki/factory-en)
 - **设置与更新 / Settings and updates**
   - [设置与存储](https://github.com/XiaoPb/janus/wiki/settings) · [EN](https://github.com/XiaoPb/janus/wiki/settings-en)
+  - [Janus MCP 工具参考](https://github.com/XiaoPb/janus/wiki/mcp-tools) · [EN](https://github.com/XiaoPb/janus/wiki/mcp-tools-en)
   - [关于、更新与反馈](https://github.com/XiaoPb/janus/wiki/updates) · [EN](https://github.com/XiaoPb/janus/wiki/updates-en)

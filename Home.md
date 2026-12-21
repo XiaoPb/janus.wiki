@@ -2,7 +2,7 @@
 
 [English](https://github.com/XiaoPb/janus/wiki/Home-en)
 
-从左侧按模块查阅操作步骤；点击主窗口顶栏的帮助图标，或从「设置 → 关于与更新 → 打开帮助」进入，无需联网。截图来自 Windows 实际界面；绘图使用示例 CSV。
+从左侧按模块查阅操作步骤；点击主窗口顶栏的帮助图标，或从「设置 → 关于与更新 → 打开帮助」进入，无需联网。图示随当前界面更新，展示 Windows 实际窗口及操作；绘图例使用示例 CSV。
 
 ## 按任务查找
 
@@ -15,7 +15,7 @@
 | 复用测试步骤 | [自动化](https://github.com/XiaoPb/janus/wiki/automation) 与 [Lua 指南](https://github.com/XiaoPb/janus/wiki/lua-guide) |
 | 核对设备固件或产测结果 | [固件升级](https://github.com/XiaoPb/janus/wiki/ota)与 [GH3220 离线产测](https://github.com/XiaoPb/janus/wiki/factory)；离线结果不代表真机通过。 |
 
-支持范围以当前 0.2 系列实现为准。较早的安装包若没有顶栏帮助图标，仍可从「关于与更新」进入。
+支持范围以当前 0.3 系列实现为准。较早的安装包若没有顶栏帮助图标，仍可从「关于与更新」进入。
 
 ## 工作区
 
@@ -50,4 +50,5 @@
 ## 设置与更新
 
 - [设置与存储](https://github.com/XiaoPb/janus/wiki/settings)
+- [Janus MCP 工具参考](https://github.com/XiaoPb/janus/wiki/mcp-tools)
 - [关于、更新与反馈](https://github.com/XiaoPb/janus/wiki/updates)

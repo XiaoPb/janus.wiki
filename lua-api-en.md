@@ -15,6 +15,10 @@ Signatures below use brackets for optional arguments. Timeouts are in millisecon
 | `janus.checksum(kind, bytes)`, `janus.verify_checksum(kind, bytes, value)` | Numeric SUM8, XOR or CRC16/MODBUS and comparison. Choose wire byte order from your protocol. |
 | `janus.log(level, text)`, `janus.result(key, value)`, `janus.finish(ok[, code])` | Bounded logs, scalar report fields (UTF-8 text, integer, finite number, or boolean), and terminal status. Use HEX for binary report fields. |
 
+![Lua editor and API reference entry point](https://raw.githubusercontent.com/wiki/XiaoPb/janus/images/lua.jpg)
+
+*Open the API reference from the Lua editor; execution remains separate from device permissions.*
+
 ## Devices and ownership
 
 | API | Contract |
@@ -48,6 +52,7 @@ Compatibility functions `janus.send`, `janus.send_hex`, `janus.send_command`, `j
 | `janus.ble.connect(alias[, opts])`, `dev:services()` | Open an authorized BLE target from prior scan results (currently Windows only for active connection), or inspect discovered services and characteristics with read permission. Other platforms can attach to supported BLE sessions already opened in Janus. |
 | `dev:write_char(path, bytes[, opts])`, `dev:next_notification([opts])` | Grant and exact UUID pair `{service_uuid=..., characteristic_uuid=...}` are required for BLE write. `opts.mode` is `auto`, `with_response`, or `without_response`; explicit modes do not silently fall back. Read a full notification from the granted RX route (bytes, UUIDs, receive time) with optional `timeout_ms`. |
 | `dev:read_char({service_uuid=..., characteristic_uuid=...}[, opts])` | Windows only. Requires a BLE connection opened by this run, read permission, and the exact granted RX characteristic to support GATT reads. Use two complete UUIDs (compact or hyphenated), with optional integer `timeout_ms` (1–600000, default 1000 ms). Each read waits no longer than the shortest of the requested timeout, 15 seconds, and the remaining run budget. Another read may be temporarily unavailable while Windows is still completing a previous timed-out read. Ineligible paths return denied or unsupported. Returns raw bytes, including a valid empty result. It cannot use a borrowed connection, read a different characteristic, or rely on write permission. The result is returned only to the caller, not as a notification, ordinary RX, log, protocol input, or counter increment. |
+| `dev:subscribe_notifications(path[, opts])`, `dev:next_secondary_notification(path[, opts])`, `dev:unsubscribe_notifications(path)` | In the Automation Parameters editor, enter `ble_notify_alias=ble:your_alias`, `ble_notify_service_uuid=full_uuid`, and `ble_notify_characteristic_uuid=full_uuid` on separate lines, then grant Read on that alias and run. Editing parameters clears grants. Only the exact, operator-selected secondary characteristic on a connection opened by this run is eligible. Use the same complete UUID pair for all calls. Timeout is an integer from 1 to 15000 ms, default 1000; the read returns raw bytes, or nil if no packet arrives in time. The one extra subscription per device is released on stop or disconnect. No changes to the primary RX, protocol input, logs, or counters. |
 | `janus.tcp.connect(alias[, opts])`, `janus.tcp.listen_aliases()`, `janus.tcp.listen(alias[, opts])` | Open a saved client alias, list approved listener aliases, or open an approved listener. Listener open defaults to 5000 ms. Choose a safe bind address before granting listen access. |
 | `listener:local_addr()`, `listener:accept([opts])`, `listener:close()` | Bound address, one independent TCP peer handle, or close the listener and its peers. `accept` defaults to 1000 ms. Accepted peers inherit the grants chosen for that listener; binding does not authenticate remote peers. |
 | `janus.mqtt.connect(alias[, opts])` | Open a granted MQTT alias using a separate temporary Client ID and exact authorized routes. The broker must grant the RX subscription before the handle is returned. |
@@ -67,4 +72,6 @@ Compatibility functions `janus.send`, `janus.send_hex`, `janus.send_command`, `j
 
 The installed protocol-frame example shows how to inspect the current binding, wait for a frame, and report a bounded result. There are no `on_rx` or `on_stop` callbacks or direct plotting calls.
 
-![Lua editor and API reference entry point](https://raw.githubusercontent.com/wiki/XiaoPb/janus/images/lua.jpg)
+### UART modem lines
+
+On a writable, script-owned native UART, `dev:set_dtr(bool)` and `dev:set_rts(bool)` return true when the driver acknowledges. `dev:serial_line_status()` additionally requires read permission and returns boolean fields `cts`, `dsr`, `dcd` and `ri`. Line changes can reset attached devices; do not toggle lines without knowing the device’s behavior. Lua does not expose latched Break.

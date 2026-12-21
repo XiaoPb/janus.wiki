@@ -24,10 +24,26 @@ For example, try Dark with **Apply for this run**, then choose **Save and apply*
 ## Key settings by category
 
 - **Appearance:** Choose Light, Dark, or System, an accent, window material, interface font and size, density, contrast, reduced motion, and sidebar defaults. Windows effects such as Mica fall back where unsupported. Choose Solid for predictable contrast or lower rendering cost. Interface and terminal fonts are separate.
+- **Background images:** Under Appearance, choose Something Blue (default), Love in Bloom, After Midnight, or First Dance. You can also browse to a local image or clear it. Glass alone shows Something Blue automatically before a user selection; selecting any preset (or restoring the default image) overlays it across the full window, including caption, sidebar, workspace and detached windows, while preserving the original material and control styling. Clearing the image or enabling high contrast restores the original material rendering. Changing presets keeps current visibility, tint mix, blur and edge lighting; Restore default image resets both the preset and its parameters. Apply for this run only, or Save and apply to keep the choice across restarts.
+- **Component transparency:** With a background image selected, adjust additional surface transparency from 0–100% independently. 0% preserves component defaults while a selected background still covers the whole window. Device records and the composer show the same background artwork; VT100 retains a dark surface, opaque ANSI text and cursor, with transparency limited for contrast. Charts and dialogs retain readability protection. Conventional materials do not enable glass refraction, rim effects, or blur. High contrast and missing artwork disable the effect.
 - **Language and time:** Switch Chinese and English, local time or UTC, date style, 12/24-hour time, and milliseconds. These change display formatting, not original CSV cells or the device clock.
 - **Terminal:** Set default receive/send formats, encoding, line ending, follow scrolling, wrapping, timestamps, receive-only view, and ANSI colors. Text uses the encoding and line ending; HEX is the direct byte view. The ANSI color setting is not the VT100 mode toggle.
 - **Connection defaults:** Set initial UART baud rate, data bits, parity, stop bits, and flow control, plus BLE scan duration, TCP timeout, and MQTT keepalive. What a session can use still depends on the transport.
 - **Plot and CSV:** Choose initial header, skip, statistics, X linking, and range preferences. Override them in a chart or import dialog without changing the original file. **Shortcuts** lists existing controls; it is not a key-binding editor.
+
+![Settings and storage screen](https://raw.githubusercontent.com/wiki/XiaoPb/janus/images/settings.jpg)
+
+*Appearance settings: select artwork, material, and independent component transparency; adjust the draft before applying.*
+
+**Dropdowns and ordinary buttons:** With a background image selected, component transparency also applies to default/secondary buttons, the Select field and its option list. Menus retain a stronger surface tint for readability; text, selection, accent, danger and success colors remain unchanged. Without artwork or in high-contrast mode, original styling is retained.
+
+![Dark appearance and artwork](https://raw.githubusercontent.com/wiki/XiaoPb/janus/images/settings-dark.jpg)
+
+*Dark appearance retains the selected artwork and material, with independently adjustable component transparency.*
+
+![Component transparency](https://raw.githubusercontent.com/wiki/XiaoPb/janus/images/settings-opacity.jpg)
+
+*Transparency affects surface fills while selected states and accents remain distinct.*
 
 ## Storage and logs
 
@@ -41,4 +57,10 @@ Janus uses a single writable storage root. Use each derived folder's **Open** ac
 
 Changing the root does not move existing files. Active recordings keep the path they started with. Apply the new setting, then start a new recording to use the new location. Application diagnostics are separate from raw device captures and don't record original traffic payloads. If needed, raise the level to reproduce a problem, retain the relevant excerpt, then restore your normal level. Review personal paths, device information, and credentials before sharing.
 
-![Settings and storage screen](https://raw.githubusercontent.com/wiki/XiaoPb/janus/images/settings.jpg)
+## Local MCP
+
+In **Settings → MCP**, enable the listener, select an access level, and trust the client. For each trusted client, choose direct serial discovery and open, BLE scan and connect, TCP or MQTT connect, and the permitted data operations. See [Janus MCP tool reference](https://github.com/XiaoPb/janus/wiki/mcp-tools-en).
+
+![Local MCP settings](https://raw.githubusercontent.com/wiki/XiaoPb/janus/images/mcp.jpg)
+
+*Enable Local MCP in Settings; manage access levels and client permissions separately.*
