@@ -26,6 +26,7 @@ The guides describe the current 0.3-series implementation. Earlier builds withou
 - [Serial and VT100](https://github.com/XiaoPb/janus/wiki/uart-en)
 - [Bluetooth LE](https://github.com/XiaoPb/janus/wiki/ble-en)
 - [TCP client and server](https://github.com/XiaoPb/janus/wiki/tcp-en)
+- [RTT](https://github.com/XiaoPb/janus/wiki/rtt-en)
 - [RFC 2217](https://github.com/XiaoPb/janus/wiki/rfc2217-en)
 - [MQTT connections and messages](https://github.com/XiaoPb/janus/wiki/mqtt-en)
 
