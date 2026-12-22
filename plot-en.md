@@ -12,6 +12,10 @@
 
 *Open a data source and choose a local CSV file or a bound device protocol.*
 
+## GH live plots and cursor readout
+
+GH function presets also use at most four traces per chart. HRV separates RRI from confidence/count into different charts. With linked X, corresponding chart cards use the same original sample and its real channel values; missing values are never substituted from nearby samples or filled with zero. Each chart retains independent Y axes and per-trace offsets. The cursor readout uses a translucent theme background to keep values, underlying curves and grid readable. Long legend labels are elided, with their full names available on hover.
+
 ## Things to know
 
 A local file must be UTF-8 (BOM allowed), at most 8 MiB, with up to 100,000 sample rows, 256 columns, and 2,000,000 cells (whichever limit applies first). Data columns accept finite numbers. Blank cells are gaps; enable the missing-value option to also treat the literal N/A as missing. Text, NaN, and Infinity are not plot values. Import, playback, preview, and export never send bytes to the device.
