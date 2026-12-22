@@ -23,7 +23,7 @@ GitHub 版本在检查更新时先校验本机平台的 Minisign 签名清单，
 1. 在 Windows 首次安装 Setup 或 MSI 时可以选择独立可写的安装目录（含空格及 Unicode 路径均支持）。升级沿用该安装类型登记的原目录，不在升级过程中迁移程序。卸载不删除用户脚本、偏好和记录；仍建议事先备份重要数据。不要安装到便携版的现有目录。
 2. macOS Apple Silicon：DMG/ZIP 可由用户自行放置；PKG 默认 Applications，并提供原生安装位置选项。Linux DEB 按系统标准路径安装，任意目录运行请使用 AppImage 或 TAR.GZ。
 3. 设置更新通道（正式版、RC 或 Nightly）。默认自动检查和后台下载在同意隐私政策后启用，用户可关闭。自动下载从官方直链开始，网络或传输故障时才按预设代理线路尝试；也可指定下载线路。SHA-256 或签名错误始终停止，不通过代理绕过安全校验。
-4. 下载完成后从设置红点快速进入重启更新；先停止设备连接、录制、OTA、自动化、Lua/MCP 等任务并保存未完成的编辑。手动下载时从 [Releases](https://github.com/XiaoPb/janus/releases) 选择与系统、CPU 和现有交付类型一致的资产，先用可信公钥验证对应平台 `SHA256SUMS.minisig`，再核对下载文件 SHA-256。详见[签名校验指南](https://github.com/XiaoPb/janus/blob/v0.4.2/docs/upgrade/release-signatures.md)。
+4. 下载完成后从设置红点快速进入重启更新；先停止设备连接、录制、OTA、自动化、Lua/MCP 等任务并保存未完成的编辑。手动下载时从 [Releases](https://github.com/XiaoPb/janus/releases) 选择与系统、CPU 和现有交付类型一致的资产，先用可信公钥验证对应平台 `SHA256SUMS.minisig`，再核对下载文件 SHA-256。详见[签名校验指南](https://github.com/XiaoPb/janus/blob/v0.4.3/docs/upgrade/release-signatures.md)。
 5. 若 GitHub 官方 macOS ARM64 Runner 在未执行任何步骤前明确分配失败，发布可能仅含 Windows 和 Linux，标题与正文会明确说明。Mac 更新器只跳过完全无 Mac 资产且另外两平台资产完整的版本，继续选择更高且兼容的有效签名版本；已安装最新兼容版本时不降级。任何不完整的 Mac 资产、签名或哈希错误仍阻断更新。旧 Mac 客户端需到下一次包含 Mac 的版本才能获得这种兼容行为。用户取消、真实测试/打包错误或不明确的容量问题不会触发部分发布。
 
 ## 反馈问题和建议
