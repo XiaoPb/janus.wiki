@@ -67,7 +67,7 @@ The application logger is local only: no serial numbers, physical addresses, acc
 
 ## Local MCP
 
-In **Settings → MCP**, enable the listener, select an access level, and trust the client. For each trusted client, choose direct serial discovery and open, BLE scan and connect, TCP or MQTT connect, and the permitted data operations. See [Janus MCP tool reference](https://github.com/XiaoPb/janus/wiki/mcp-tools-en).
+In **Settings → MCP**, enable the listener, select an access level, and trust the client. For each trusted client, choose direct serial discovery and open, BLE scan and connect, TCP or MQTT connect, and the permitted data operations. UDP and read-only Modbus require both the independent global custom and selected-client grants; existing levels do not automatically add either capability. See [Janus MCP tool reference](https://github.com/XiaoPb/janus/wiki/mcp-tools-en).
 
 ![Local MCP settings](https://raw.githubusercontent.com/wiki/XiaoPb/janus/images/mcp.jpg)
 

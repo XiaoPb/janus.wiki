@@ -67,7 +67,7 @@
 
 ## 本机 MCP
 
-在「设置 → MCP」启用监听、选择访问等级并信任客户端。在客户端名下可按能力配置串口发现与打开、BLE 扫描与连接、TCP 和 MQTT 连接，以及主动连接的收发权限。详见 [Janus MCP 工具参考](https://github.com/XiaoPb/janus/wiki/mcp-tools)。
+在「设置 → MCP」启用监听、选择访问等级并信任客户端。在客户端名下可按能力配置串口发现与打开、BLE 扫描与连接、TCP 和 MQTT 连接，以及主动连接的收发权限。UDP 和 Modbus 只读需全局自定义及该客户端分别明确启用独立能力，原访问等级不会自动扩展新权限。详见 [Janus MCP 工具参考](https://github.com/XiaoPb/janus/wiki/mcp-tools)。
 
 ![本机 MCP 设置](https://raw.githubusercontent.com/wiki/XiaoPb/janus/images/mcp.jpg)
 
