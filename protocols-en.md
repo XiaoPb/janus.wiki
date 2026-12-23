@@ -263,3 +263,7 @@ Each protocol has four typical inputs below. Text rows omit line endings; append
 | Final fragment without index | `AA 11 05 C0 47 05 01 02 0F` | Key `G`, invocation `5`, no fragment index; preserves `01 02`. |
 
 For additional inputs, boundary behavior, and verification records, see [Protocol test cases](https://github.com/XiaoPb/janus/wiki/protocol-tests-en).
+
+### Protocol diagnostics
+
+Confirmed transaction timeouts, exceptions/invalid replies and recording failures use bounded categories and internal session/request IDs, never register values, application fields, real endpoints or raw payloads. `operation=poll reason=awaiting_reply` is an observed waiting warning rather than a final transaction failure; a later confirmed failure uses the same correlation ID. See [application logs](https://github.com/XiaoPb/janus/wiki/settings-en#diagnose-an-error).
