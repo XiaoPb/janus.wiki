@@ -8,14 +8,14 @@
 
 | 想做什么 | 从哪里开始 |
 | --- | --- |
-| 验证收发是否通 | [串口与 VT100](https://github.com/XiaoPb/janus/wiki/uart)、[BLE](https://github.com/XiaoPb/janus/wiki/ble)、[TCP](https://github.com/XiaoPb/janus/wiki/tcp)或 [MQTT](https://github.com/XiaoPb/janus/wiki/mqtt) |
+| 验证收发是否通 | [串口与 VT100](https://github.com/XiaoPb/janus/wiki/uart)、[BLE](https://github.com/XiaoPb/janus/wiki/ble)、[TCP / UDP](https://github.com/XiaoPb/janus/wiki/tcp)或 [MQTT](https://github.com/XiaoPb/janus/wiki/mqtt) |
 | 让网络客户端操作串口参数 | [RFC 2217](https://github.com/XiaoPb/janus/wiki/rfc2217)。普通 TCP 只传输字节，不协商串口参数。 |
 | 从收到的字节中提取数值 | [设备协议与记录](https://github.com/XiaoPb/janus/wiki/protocols)。先对照数据类型、行结束符、分隔符或二进制字节序。 |
 | 打开文件或实时波形并做测量 | [绘图与 CSV](https://github.com/XiaoPb/janus/wiki/plot)。本地 CSV 图和实时协议图不需要反复切换页面。 |
 | 复用测试步骤 | [自动化](https://github.com/XiaoPb/janus/wiki/automation) 与 [Lua 指南](https://github.com/XiaoPb/janus/wiki/lua-guide) |
 | 核对设备固件或产测结果 | [固件升级](https://github.com/XiaoPb/janus/wiki/ota)与 [GH3220 离线产测](https://github.com/XiaoPb/janus/wiki/factory)；离线结果不代表真机通过。 |
 
-本指南以当前 [Janus v0.5.3](https://github.com/XiaoPb/janus/releases/tag/v0.5.3) 为准；交流和安装请参阅[关于、更新与反馈](https://github.com/XiaoPb/janus/wiki/updates)。较早的安装包若没有顶栏帮助图标，仍可从「关于与更新」进入。本版本提供 Windows x64、macOS Apple Silicon 和 Ubuntu 24.04 x64 安装包。
+本指南以当前 [Janus v0.6.1](https://github.com/XiaoPb/janus/releases/tag/v0.6.1) 为准；交流和安装请参阅[关于、更新与反馈](https://github.com/XiaoPb/janus/wiki/updates)。较早的安装包若没有顶栏帮助图标，仍可从「关于与更新」进入。本版本提供 Windows x64 和 Ubuntu 24.04 x64 安装包。macOS 同一提交已通过真实 CI 测试，但正式打包 runner 因容量未分配而跳过，当前版本无 macOS 安装资产。
 
 ## 工作区
 

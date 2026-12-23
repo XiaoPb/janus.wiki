@@ -8,14 +8,14 @@ Browse the guides by module. In Janus, use the title bar help icon or choose **S
 
 | Task | Start here |
 | --- | --- |
-| Check basic send and receive | [Serial and VT100](https://github.com/XiaoPb/janus/wiki/uart-en), [BLE](https://github.com/XiaoPb/janus/wiki/ble-en), [TCP](https://github.com/XiaoPb/janus/wiki/tcp-en), or [MQTT](https://github.com/XiaoPb/janus/wiki/mqtt-en) |
+| Check basic send and receive | [Serial and VT100](https://github.com/XiaoPb/janus/wiki/uart-en), [BLE](https://github.com/XiaoPb/janus/wiki/ble-en), [TCP / UDP](https://github.com/XiaoPb/janus/wiki/tcp-en), or [MQTT](https://github.com/XiaoPb/janus/wiki/mqtt-en) |
 | Control serial parameters across a network | [RFC 2217](https://github.com/XiaoPb/janus/wiki/rfc2217-en). Plain TCP carries bytes but does not negotiate serial settings. |
 | Extract values from received bytes | [Device protocols and recording](https://github.com/XiaoPb/janus/wiki/protocols-en). Check the input type, record boundary, delimiter, or byte order first. |
 | Plot a file or live stream and take measurements | [Charts and CSV](https://github.com/XiaoPb/janus/wiki/plot-en). File and live sessions both keep controls on the chart page. |
 | Reuse a test sequence | [Automation](https://github.com/XiaoPb/janus/wiki/automation-en) and the [Lua guide](https://github.com/XiaoPb/janus/wiki/lua-guide-en) |
 | Update device firmware or review a production-test result | [Firmware updates](https://github.com/XiaoPb/janus/wiki/ota-en) and [GH3220 offline rehearsal](https://github.com/XiaoPb/janus/wiki/factory-en). A rehearsal is not a hardware pass. |
 
-These guides describe [Janus v0.5.3](https://github.com/XiaoPb/janus/releases/tag/v0.5.3). See [About, updates and feedback](https://github.com/XiaoPb/janus/wiki/updates-en) for installation and upgrades. This release includes Windows x64, Apple Silicon macOS, and Ubuntu 24.04 x64 packages. Earlier builds without the title-bar help icon still have the About page entry.
+These guides describe [Janus v0.6.1](https://github.com/XiaoPb/janus/releases/tag/v0.6.1). See [About, updates and feedback](https://github.com/XiaoPb/janus/wiki/updates-en) for installation and upgrades. This release includes Windows x64 and Ubuntu 24.04 x64 packages. The same commit passed actual macOS CI tests, but the release runner was unavailable due to capacity; no macOS package is published for this version. Earlier builds without the title-bar help icon still have the About page entry.
 
 ## Workspace
 
