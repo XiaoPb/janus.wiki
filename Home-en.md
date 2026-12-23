@@ -15,7 +15,7 @@ Browse the guides by module. In Janus, use the title bar help icon or choose **S
 | Reuse a test sequence | [Automation](https://github.com/XiaoPb/janus/wiki/automation-en) and the [Lua guide](https://github.com/XiaoPb/janus/wiki/lua-guide-en) |
 | Update device firmware or review a production-test result | [Firmware updates](https://github.com/XiaoPb/janus/wiki/ota-en) and [GH3220 offline rehearsal](https://github.com/XiaoPb/janus/wiki/factory-en). A rehearsal is not a hardware pass. |
 
-These guides describe [Janus v0.5.2](https://github.com/XiaoPb/janus/releases/tag/v0.5.2). See [About, updates and feedback](https://github.com/XiaoPb/janus/wiki/updates-en) for installation and upgrades. This release includes Windows x64, Apple Silicon macOS, and Ubuntu 24.04 x64 packages. Earlier builds without the title-bar help icon still have the About page entry.
+These guides describe [Janus v0.5.3](https://github.com/XiaoPb/janus/releases/tag/v0.5.3). See [About, updates and feedback](https://github.com/XiaoPb/janus/wiki/updates-en) for installation and upgrades. This release includes Windows x64, Apple Silicon macOS, and Ubuntu 24.04 x64 packages. Earlier builds without the title-bar help icon still have the About page entry.
 
 ## Workspace
 
