@@ -15,7 +15,9 @@
 | 复用测试步骤 | [自动化](https://github.com/XiaoPb/janus/wiki/automation) 与 [Lua 指南](https://github.com/XiaoPb/janus/wiki/lua-guide) |
 | 核对设备固件或产测结果 | [固件升级](https://github.com/XiaoPb/janus/wiki/ota)与 [GH3220 离线产测](https://github.com/XiaoPb/janus/wiki/factory)；离线结果不代表真机通过。 |
 
-本指南以当前 [Janus v0.4.3](https://github.com/XiaoPb/janus/releases/tag/v0.4.3) 为准；交流和安装请参阅[关于、更新与反馈](https://github.com/XiaoPb/janus/wiki/updates)。较早的安装包若没有顶栏帮助图标，仍可从「关于与更新」进入。
+本指南以当前 [Janus v0.5.0](https://github.com/XiaoPb/janus/releases/tag/v0.5.0) 为准；交流和安装请参阅[关于、更新与反馈](https://github.com/XiaoPb/janus/wiki/updates)。较早的安装包若没有顶栏帮助图标，仍可从「关于与更新」进入。
+
+本版本提供 Windows 和 Linux 安装包；macOS 因 GitHub 托管 Runner 资源未分配，本版未产包。
 
 ## 工作区
 

@@ -14,7 +14,7 @@
 
 ## GH live plots and cursor readout
 
-GH function presets also use at most four traces per chart. HRV separates RRI from confidence/count into different charts. With linked X, corresponding chart cards use the same original sample and its real channel values; missing values are never substituted from nearby samples or filled with zero. Each chart retains independent Y axes and per-trace offsets. The cursor readout uses a translucent theme background to keep values, underlying curves and grid readable. Long legend labels are elided, with their full names available on hover. Only the hovered chart displays the mouse Y value.
+Every chart, including GH live presets, displays at most four traces. HRV uses a four-channel RRI chart and a separate confidence/count chart, with independent Y axes. With linked X enabled, hovering either algorithm chart reads the same source sample on both; only the hovered chart displays a mouse Y value. Normal-length legend names remain complete; unusually long names are shortened with their full names available on hover. Missing channel values are not substituted with nearby samples or zeros. Each chart retains its per-trace offsets. The cursor readout has a translucent theme background so values, grid and underlying curves can be read together.
 
 ## Things to know
 
