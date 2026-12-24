@@ -18,7 +18,7 @@
 
 ## Things to know
 
-UDP and TCP use the same network module and tab navigation. A UDP bind is not a TCP connection; inspect the actual local endpoint, datagram count and peer in its tab. Use JCAP to preserve the raw UDP packet boundaries. The Modbus RTU/TCP tool in Device Protocols claims the exact selected existing session; navigation does not release it. Release a healthy claim explicitly or disconnect. A write preview is invalidated on navigation; the independent local simulator keeps running until explicitly stopped or the application exits.
+UDP and TCP use the same network module and tab navigation. A UDP bind is not a TCP connection; inspect the actual local endpoint, datagram count and peer in its tab. Use JCAP to preserve the raw UDP packet boundaries. The Modbus RTU/TCP tool in Device Protocols claims the exact selected existing session; navigation does not release it. Release a healthy claim explicitly or disconnect. A local manual write preview is invalidated on navigation; agent write tickets are independently reviewed in the main shell and expire. The manual simulator runs until stopped or exit; an owned agent simulator also stops on authorization/run termination.
 
 Recently used device and CSV shortcuts are saved locally across restarts. A device shortcut focuses its open tab or takes you to the module if the connection has closed; it never reconnects. A CSV opens only when you select its shortcut. To free a port, stop a hardware action, or finish a recording, explicitly stop or disconnect it in the session instead of only changing pages.
 
@@ -32,6 +32,10 @@ When the main rail is collapsed, hover over a navigation or Settings icon for it
 - **Tab navigation:** Ctrl+Tab and Ctrl+Shift+Tab cycle to the next and previous tabs in the current module. With focus on the tab strip, use Left/Right for tab focus. Ctrl+F4 closes the selected closable tab, not a pinned entry. Esc dismisses foreground search or dialogs; finish IME composition first if candidates are open.
 - **Detached windows:** Drag a detachable tab outside the strip past the drag threshold and release. Horizontal movement inside the strip does not detach it. A detached chart still uses the same charts and data. Close its window to return the tab to the main window, not create a copy. Closing the main window closes the detached windows too.
 - **Sidebars:** Use the main rail button or drag its boundary to collapse or expand it. The device session sidebar is separate. Manual changes do not overwrite defaults; use **Settings → Appearance** to change how the application or a new session opens.
+
+### Operation notifications
+
+Operation failures, warnings, completion messages and application updates use the same bottom-right notification component as TCP. Diagnostic incidents are deduplicated and are not repeatedly emitted while drawing a page. Field validation, persistent connection status, recording/transaction results, safety confirmations and raw device logs remain in their appropriate views. Notifications do not bring a tray-hidden window to the foreground.
 
 ## Common questions
 
